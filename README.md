@@ -2,7 +2,7 @@
 
 [Ver versión en español](README.es.md)
 
-[![CI](https://github.com/angel-wm/online-retail-sales-analysis/actions/workflows/source-static-validation.yml/badge.svg)](https://github.com/angel-wm/online-retail-sales-analysis/actions/workflows/source-static-validation.yml)
+[![Source and static validation on main](https://github.com/angel-wm/online-retail-sales-analysis/actions/workflows/source-static-validation.yml/badge.svg?branch=main&event=push)](https://github.com/angel-wm/online-retail-sales-analysis/actions/workflows/source-static-validation.yml?query=branch%3Amain+event%3Apush) [![Power BI Desktop](https://img.shields.io/badge/Power%20BI-Desktop-b88100)](#open-and-explore) [![License MIT](https://img.shields.io/badge/License-MIT-blue)](LICENSE)
 
 A two-page Power BI project for exploring merchandise sales, customer coverage and cancellation/reversal value in the UCI Online Retail dataset. It includes an interactive PBIX, the original Excel source, editable report and model definitions, and reproducible financial checks.
 

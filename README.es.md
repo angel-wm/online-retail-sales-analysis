@@ -1,6 +1,8 @@
 # Análisis de ventas de retail online del Reino Unido
 
-[English](README.md) · **Español** · [Estado de CI](https://github.com/angel-wm/online-retail-sales-analysis/actions/workflows/source-static-validation.yml)
+[English](README.md) · **Español**
+
+[![Validación estática y de origen en main](https://github.com/angel-wm/online-retail-sales-analysis/actions/workflows/source-static-validation.yml/badge.svg?branch=main&event=push)](https://github.com/angel-wm/online-retail-sales-analysis/actions/workflows/source-static-validation.yml?query=branch%3Amain+event%3Apush) [![Power BI Desktop](https://img.shields.io/badge/Power%20BI-Desktop-b88100)](#abrir-y-explorar) [![Licencia MIT](https://img.shields.io/badge/Licencia-MIT-blue)](LICENSE)
 
 Proyecto de Power BI de dos páginas para explorar ventas de mercancía, cobertura de clientes y valor de cancelaciones/reversos del dataset Online Retail de UCI. Incluye un PBIX interactivo, el Excel original, las definiciones editables del reporte y del modelo, y comprobaciones financieras reproducibles.
 
