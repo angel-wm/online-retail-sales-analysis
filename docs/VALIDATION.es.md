@@ -49,6 +49,18 @@ dotnet run --no-restore --project scripts/tmdl-check/TmdlCheck.csproj -- --deskt
 
 También puedes usar `--monthly` o `--scatter` con sus respectivos archivos de salida. Solo `--desktop --refresh` solicita un refresco completo de M. [Ejemplos DAX](../evidence/validation/desktop-queries.dax)
 
-Quedan fuera de la cobertura completa las combinaciones de selectores y selecciones múltiples, la matriz de interacciones, los empates de Top N, el diseño al 100 %, la accesibilidad, el rendimiento, la vista móvil y Power BI Service. Al distribuir una nueva exportación, repite la apertura y compara sus dos páginas y valores con el PBIP. [Actualizar la exportación](SETUP.es.md#actualizar-el-pbix-exportado)
+## Aceptación en Power BI Desktop
+
+**Aceptado el 8 de diciembre de 2026.** El propietario del proyecto confirmó que completó las pruebas finales de la entrega de portafolio en Power BI Desktop:
+
+- Configurar y refrescar el PBIP desde una copia limpia del repositorio con el Excel incluido.
+- Probar ambas páginas, incluidos los selectores sincronizados, la selección múltiple y la limpieza de filtros, las interacciones entre gráficos, las clasificaciones y la información emergente.
+- Reabrir el PBIX publicado y comprobar las dos páginas.
+
+La aceptación se basa en la confirmación del propietario. Los registros nativos anteriores conservan sus fechas y resultados originales. El reporte, la exportación y las capturas de esta entrega se sincronizaron en el [PR #6](https://github.com/angel-wm/online-retail-sales-analysis/pull/6).
+
+Al publicar una nueva versión del PBIX, repite las [comprobaciones de exportación y reapertura](SETUP.es.md#actualizar-el-pbix-exportado). La aceptación cubre el uso en Power BI Desktop. La accesibilidad, la vista móvil, Power BI Service y el rendimiento quedan fuera de su alcance documentado.
+
+## Verificación opcional de recuperación
 
 La verificación opcional de recuperación usa `python scripts/validate_integrity.py --local-recovery` y requiere los archivos originales y el manifiesto local en `backups/`. Las comprobaciones normales funcionan desde una copia completa del repositorio.

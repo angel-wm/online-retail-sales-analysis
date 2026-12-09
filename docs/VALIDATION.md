@@ -121,21 +121,17 @@ The same tool supports `--monthly` and `--scatter` in place of `--desktop`, with
 
 For manual query-view inspection, [desktop-queries.dax](../evidence/validation/desktop-queries.dax) contains equivalent examples. Query-view execution and all chart interactions were not established by the recorded automated query checks.
 
-### Functional testing reported by the maintainer
+## Desktop acceptance
 
-The maintainer has reported testing the PBIP and exported PBIX in Power BI Desktop. No separate, itemized acceptance record was supplied for that report, so the repository retains the dated native observations below and does not present the CI ZIP integrity check as a Desktop open test. This section distinguishes that report from the full optional interaction checklist rather than negating the maintainer's testing.
+**Accepted on 2026-12-08.** The project owner confirmed completion of the final Power BI Desktop checks for the portfolio delivery:
 
-## Remaining Desktop acceptance
+- Configure and refresh the PBIP from a clean checkout using the bundled Excel source.
+- Exercise both pages, including selector synchronization, multi-selection and clearing, chart interactions, rankings and tooltips.
+- Reopen the published PBIX and check both report pages.
 
-The report was rendered and saved/reopened, and selected filter cases were exercised. The following broader checks remain outside the recorded scope:
+The owner’s confirmation establishes acceptance. The earlier native receipts above retain their original results and dates. The report, export and previews for this delivery were synchronized in [PR #6](https://github.com/angel-wm/online-retail-sales-analysis/pull/6).
 
-1. Exercise Year, Country and Line Type synchronization in both directions, including multi-selection and clear behavior under chart selections.
-2. Check every configured chart-to-chart and chart-to-card interaction, page navigation and what selections persist. Confirm the selector lists stay stable when a chart mark is selected.
-3. Check all dynamic Top N populations and tie cases, full product names and tooltip fields under narrow filters, and known-customer exclusion of blanks. Fewer eligible entries can legitimately produce fewer marks.
-4. Review the complete report at 100% zoom and any intended display sizes. Scatter focus mode was checked; that does not cover every visual at 100%.
-5. When updating the PBIX snapshot, repeat the [export and reopen checks](SETUP.md#refresh-the-pbix-export). Accessibility, mobile layouts, Power BI Service behavior and performance testing have not been established here.
-
-These limits should travel with any claims about the report. They do not prevent inspecting the PBIP, its current screenshots or the supported numerical checks.
+Repeat the [export and reopen checks](SETUP.md#refresh-the-pbix-export) when publishing a revised PBIX. The portfolio acceptance covers Power BI Desktop usage. Accessibility, mobile layouts, Power BI Service and performance are outside its documented scope.
 
 ## Optional local recovery verification
 

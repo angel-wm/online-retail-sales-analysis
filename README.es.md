@@ -6,6 +6,8 @@
 
 Proyecto de Power BI de dos páginas para explorar ventas de mercancía, cobertura de clientes y valor de cancelaciones/reversos del dataset Online Retail de UCI. Incluye un PBIX interactivo, el Excel original, las definiciones editables del reporte y del modelo, y comprobaciones financieras reproducibles.
 
+**Estado: completado.** El portafolio está publicado y el propietario confirmó la [aceptación en Power BI Desktop](docs/VALIDATION.es.md#aceptación-en-power-bi-desktop) el 8 de diciembre de 2026.
+
 - **[Abre el PBIX](exports/uk-online-retail-sales-analysis.pbix)** para explorar el reporte en Power BI Desktop con los datos ya cargados.
 - **[Edita el PBIP](uk-online-retail-sales-analysis.pbip)** desde una copia completa del repositorio. La [guía de configuración](docs/SETUP.es.md) explica cómo conectar el Excel y actualizar el modelo.
 
