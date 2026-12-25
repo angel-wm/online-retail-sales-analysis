@@ -62,4 +62,4 @@ Year, Country and Line Type use shared synchronization groups across both pages.
 
 The configured interactions send selector and chart selections to cards and charts on the same page. Chart selections do not filter the selector lists. Clear selectors does not promise to clear selected chart marks or remove Top N rules.
 
-These are configuration facts checked in [report-checks.json](../evidence/validation/report-checks.json). Native checks covered the rendered pages and selected filter cases; the complete interaction checklist remains separate in [Validation](VALIDATION.md#remaining-desktop-acceptance).
+[report-checks.json](../evidence/validation/report-checks.json) records the configuration checks. Native checks covered both rendered pages and selected filter cases. See [Desktop acceptance](VALIDATION.md#desktop-acceptance) for the final interaction checks confirmed by the project owner.
